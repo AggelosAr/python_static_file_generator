@@ -1,5 +1,7 @@
 # Python Static File Generator
 
+[![Tests](https://github.com/AggelosAr/python_static_file_generator/actions/workflows/tests.yml/badge.svg)](https://github.com/AggelosAr/python_static_file_generator/actions/workflows/tests.yml)
+
 A lightweight Python-based static site generator that converts Markdown files to HTML with support for inline styling, links, and modular content blocks.
 
 ## Table of Contents
